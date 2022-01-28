@@ -23,8 +23,7 @@ AXI address:  0x6000_0000~0x7fff_ffff
 Connection : type C cable (cabale 上下有方向性)
 
 
-
-# # ### ## Principle : 
+**Principle : **
 
 Step1:  How to access the sdc021 register
 After pcie initial sequence, A600 & FIE3240 pcie go into L0 state. RC can access the xilinx pcie configuration space. Configure RC’s outbound and set EP’s pcie addr. RC can access SDC021 .
